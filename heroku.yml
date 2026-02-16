@@ -1,0 +1,8 @@
+build:
+  docker:
+    worker: Dockerfile
+  config:
+    PYTHON_VERSION: 3.12
+
+run:
+  worker: python bot.py

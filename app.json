@@ -1,0 +1,48 @@
+{
+    "name": "API Extractor Bot",
+    "description": "بوت تليجرام لاستخراج API ID و API Hash من حسابات التليجرام",
+    "keywords": [
+        "python",
+        "telegram",
+        "bot",
+        "api",
+        "extractor"
+    ],
+    "website": "https://t.me/YourChannel",
+    "repository": "https://github.com/YourUsername/api-extractor-bot",
+    "success_url": "https://t.me/YourChannel",
+    "stack": "container",
+    "env": {
+        "API_ID": {
+            "description": "الـ API ID الخاص بتطبيقك من my.telegram.org",
+            "value": "",
+            "required": true
+        },
+        "API_HASH": {
+            "description": "الـ API Hash الخاص بتطبيقك من my.telegram.org",
+            "value": "",
+            "required": true
+        },
+        "BOT_TOKEN": {
+            "description": "توكن البوت من @BotFather",
+            "value": "",
+            "required": true
+        },
+        "OWNER_ID": {
+            "description": "معرف حسابك الشخصي (لتكون مشرفاً)",
+            "value": "",
+            "required": true
+        }
+    },
+    "buildpacks": [
+        {
+            "url": "heroku/python"
+        }
+    ],
+    "formation": {
+        "worker": {
+            "quantity": 1,
+            "size": "free"
+        }
+    }
+}
